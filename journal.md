@@ -21,4 +21,10 @@ in this part,i designed the central shaft and bearing system for the coffee grin
 ## hrs spent: 1.5
 # date: 20/12
 ### Journal3:
-in this part,i designed the grind adjustment mechanism for the coffee grinder.i created the adjustment ring, threaded ring, upper burr adjustment carrier, locking ring and grind size indicator.i assembled these parts with the existing burr mechanism so that rotating the adjustment ring moves the upper burr vertically and changes the gap between the two burrs. I also added grip details and markings to make the adjustment easier to use. Finally, I checked the alignment and clearances to make sure the adjustment mechanism works properly without interfering with the shaft and bearing system.
+in this part,i designed the grind adjustment mechanism for the coffee grinder.i created the adjustment ring, threaded ring, upper burr adjustment carrier, locking ring and grind size indicator.i assembled these parts with the existing burr mechanism so that rotating the adjustment ring moves the upper burr vertically and changes the gap between the two burrs.i also added grip details and markings to make the adjustment easier to use. finally, i checked the alignment and clearances to make sure the adjustment mechanism works properly without interfering with the shaft and bearing system.
+<img width="522" height="310" alt="image" src="https://github.com/user-attachments/assets/1bb871b5-79a6-4456-a492-dbeff63bd120" />
+<img width="515" height="393" alt="image" src="https://github.com/user-attachments/assets/7a7f69b2-96cd-4546-a1ea-f34c608ffe8f" />
+## hrs spent: 1.5
+# date: 20/12
+### Journal4:
+first i change the color ,then i designed the crank handle assembly for the coffee grinder.i created the crank arm, shaft connector,and  rotating grip, grip axle and retaining component as separate parts.i connected the crank arm to the central shaft and added a rotating grip at the end so it can turn freely while using the grinder.i also added rounded edges and grip details to make the handle look more comfortable and realistic.finally,i assembled all the parts and checked the rotation and clearance to make sure the handle does not collide with the other components.
