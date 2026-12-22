@@ -24,7 +24,22 @@ in this part,i designed the central shaft and bearing system for the coffee grin
 in this part,i designed the grind adjustment mechanism for the coffee grinder.i created the adjustment ring, threaded ring, upper burr adjustment carrier, locking ring and grind size indicator.i assembled these parts with the existing burr mechanism so that rotating the adjustment ring moves the upper burr vertically and changes the gap between the two burrs.i also added grip details and markings to make the adjustment easier to use. finally, i checked the alignment and clearances to make sure the adjustment mechanism works properly without interfering with the shaft and bearing system.
 <img width="522" height="310" alt="image" src="https://github.com/user-attachments/assets/1bb871b5-79a6-4456-a492-dbeff63bd120" />
 <img width="515" height="393" alt="image" src="https://github.com/user-attachments/assets/7a7f69b2-96cd-4546-a1ea-f34c608ffe8f" />
-## hrs spent: 1.5
+## hrs spent: 1.25
 # date: 20/12
 ### Journal4:
 first i change the color ,then i designed the crank handle assembly for the coffee grinder.i created the crank arm, shaft connector,and  rotating grip, grip axle and retaining component as separate parts.i connected the crank arm to the central shaft and added a rotating grip at the end so it can turn freely while using the grinder.i also added rounded edges and grip details to make the handle look more comfortable and realistic.finally,i assembled all the parts and checked the rotation and clearance to make sure the handle does not collide with the other components.
+<img width="485" height="192" alt="image" src="https://github.com/user-attachments/assets/3a8ebeff-b25d-4e55-bfbc-85fd9186e412" />
+<img width="535" height="390" alt="image" src="https://github.com/user-attachments/assets/3c2df61a-0ba9-45dc-b68c-7e18be96215c" />
+## hrs spent: 1.25
+# date: 22/12
+### Journal5:
+in this part,i worked on the grounds collection container and its attachment mechanism.i improved the existing container by adding a better rim and rounded bottom and grip details.i also designed the attachment ring, locking tabs and sealing ring to connect the container to the bottom of the grinder.i used a quarter-turn locking mechanism so the container can be easily attached and removed by rotating it. finally, I assembled the parts and checked their alignment and clearances to make sure the container fits properly without interfering with the other components.
+<img width="316" height="215" alt="image" src="https://github.com/user-attachments/assets/408ffa6b-0b00-41f0-ab7c-ce5af3785b2c" />
+<img width="222" height="215" alt="image" src="https://github.com/user-attachments/assets/cf1e9aa1-06a9-488a-a55c-4322be5c7a20" />
+<img width="150" height="305" alt="image" src="https://github.com/user-attachments/assets/c2339026-51b7-416b-a289-db985d18694f" />
+## hrs spent: 1.25
+# date: 22/12
+### Journa6:
+i assembled all the components of the coffee grinder that were designed in the previous phases.i brought together the main body,hopper,grinding burrs,central shaft,bearings,adjustment mechanism,crank handle and grounds container to form the complete grinder.i organised the components and added the required joints to show how the different parts move.i also checked the shaft rotation, crank movement, grind adjustment and container attachment.i checked for alignment issues, overlapping parts and clearances to make sure everything fits together properly.
+<img width="543" height="686" alt="image" src="https://github.com/user-attachments/assets/38f2089a-1d30-4596-95c7-c59db170672b" />
+<img width="347" height="355" alt="image" src="https://github.com/user-attachments/assets/64a5c77f-b663-4b8f-8b85-2dca3c0b8429" />
